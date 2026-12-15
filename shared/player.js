@@ -241,8 +241,9 @@ function audioLoad(sl){
   a.onerror=function(){if(A.a===a){A.has=false;setPlayUI(false);showCC();}};
 }
 function showCC(){
-  var sl=SL[S.cur],want=pref.cc===null?(!A.has&&window.innerWidth>900):pref.cc;
+  var sl=SL[S.cur],want=A.has&&(pref.cc===null?false:pref.cc);
   U.cc.classList.toggle('hide',!want||!sl.narr);
+  U.ccb.style.display=A.has?'':'none';
   U.ccb.setAttribute('aria-pressed',String(!!want));
   U.cctxt.textContent=sl.narr||'';
   U.cclab.textContent=A.has?'Κείμενο αφήγησης':'Κείμενο αφήγησης (η ηχογράφηση προστίθεται αργότερα)';
