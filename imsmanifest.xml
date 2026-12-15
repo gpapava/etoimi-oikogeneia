@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eo_u1_pkg" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="eo_u1_org">
+    <organization identifier="eo_u1_org">
+      <title>Ενότητα 1 - Το Οικογενειακό Σχέδιο (slides με αφήγηση)</title>
+      <item identifier="eo_u1_item" identifierref="eo_u1_res" isvisible="true"><title>Ενότητα 1 - Το Οικογενειακό Σχέδιο (slides με αφήγηση)</title></item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="eo_u1_res" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/><file href="unit.js"/><file href="shared/player.css"/><file href="shared/player.js"/><file href="shared/art.js"/>
+    </resource>
+  </resources>
+</manifest>
